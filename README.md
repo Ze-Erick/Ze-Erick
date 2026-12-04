@@ -1,16 +1,43 @@
-## Hi there 👋
+# Olá, eu sou Jose Erick Santiago 👋
 
-<!--
-**Ze-Erick/Ze-Erick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de Tecnologia da Informação com atuação prática em **infraestrutura, automação e desenvolvimento em Python**.
 
-Here are some ideas to get you started:
+Atualmente, desenvolvo e documento soluções envolvendo **Linux, Docker, Active Directory, redes, virtualização, monitoramento e automação**, além de projetos acadêmicos de Inteligência Artificial aplicada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projeto em destaque
+
+### SafePath Rescue V4.5
+Sistema inteligente de simulação de resgate desenvolvido em Python e Pygame, com:
+
+- Busca em Largura para planejamento de rotas;
+- Lógica Fuzzy para avaliação de risco;
+- replanejamento dinâmico diante de fogo, fumaça e escombros;
+- três missões progressivas;
+- controle PS4 via Bluetooth;
+- testes automatizados com Robot Framework;
+- executável independente para Windows;
+- documentação técnica e pacote de continuidade.
+
+**Resultados finais:** 70 testes canônicos, 140 execuções amplas de regressão, 0 falhas e executável validado em computador sem Python.
+
+🔗 [Conheça o SafePath Rescue](https://github.com/Ze-Erick/safepath-rescue)
+
+## 🧰 Tecnologias e interesses
+
+- Python e automação
+- Linux e Docker
+- Active Directory e redes
+- Pygame e simulações
+- Robot Framework e testes
+- PowerShell
+- Infraestrutura e continuidade operacional
+- Inteligência Artificial aplicada
+
+## 📌 Sobre minha forma de trabalhar
+
+Gosto de acompanhar todas as fases de um projeto: entender o problema, montar um laboratório, experimentar, corrigir, validar, documentar e transformar o resultado em uma solução utilizável e continuável.
+
+## 📫 Contato
+
+- [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-erick-santiago-418620172/)
+- Minas Gerais, Brasil
