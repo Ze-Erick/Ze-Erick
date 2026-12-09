@@ -22,6 +22,17 @@ Sistema inteligente de simulação de resgate desenvolvido em Python e Pygame, c
 
 🔗 [Conheça o SafePath Rescue](https://github.com/Ze-Erick/safepath-rescue)
 
+### Capítulo Nós
+Aplicativo mobile Android standalone desenvolvido em React Native e Expo, com pipeline automatizado de processamento de mídia em PowerShell:
+
+- linha do tempo interativa virtualizada com visualização em tela cheia;
+- trilha sonora integrada com controle de ciclo de vida do sistema (`AppState` + `expo-audio`);
+- contador dinâmico em tempo real;
+- script PowerShell (`System.Drawing`) para correção EXIF, compressão em lote e geração automática do módulo de dados;
+- empacotamento standalone offline (`.apk`) via EAS Build.
+
+🔗 [Conheça o Capítulo Nós](https://github.com/Ze-Erick/capitulo-nos)
+
 ## 🧰 Tecnologias e interesses
 
 - Python e automação
